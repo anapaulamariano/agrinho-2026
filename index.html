@@ -2,40 +2,88 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Agrinho 2026</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, Futuro Sustentável</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>🌱 Agro Forte, Futuro Sustentável</h1>
-        <p>Equilíbrio entre produção e meio ambiente</p>
-    </header>
+<header>
+    <h1>🌱 Agro Forte, Futuro Sustentável</h1>
+    <p>Equilíbrio entre produção e meio ambiente</p>
+</header>
 
-    <main>
-        <section>
-            <h2>Calculadora de Economia de Água</h2>
+<nav>
+    <a href="#agro">O Agro</a>
+    <a href="#sustentabilidade">Sustentabilidade</a>
+    <a href="#tecnologia">Tecnologia</a>
+    <a href="#curiosidades">Curiosidades</a>
+</nav>
 
-            <input type="number" id="agua" placeholder="Litros utilizados por dia">
+<section id="agro">
+    <h2>🌾 A Importância do Agro</h2>
+    <p>
+        A agricultura é responsável pela produção dos alimentos que chegam à nossa mesa.
+        Além disso, gera empregos e movimenta a economia do Brasil.
+    </p>
+</section>
 
-            <button onclick="calcular()">Calcular</button>
+<section id="sustentabilidade">
+    <h2>🌎 Sustentabilidade no Campo</h2>
+    <p>
+        A sustentabilidade busca produzir alimentos sem causar danos ao meio ambiente.
+        Algumas práticas sustentáveis incluem:
+    </p>
 
-            <p id="resultado"></p>
-        </section>
+    <ul>
+        <li>Uso racional da água</li>
+        <li>Proteção das nascentes</li>
+        <li>Plantio direto</li>
+        <li>Rotação de culturas</li>
+        <li>Recuperação de áreas degradadas</li>
+    </ul>
+</section>
 
-        <section>
-            <h2>Dicas Sustentáveis</h2>
+<section id="tecnologia">
+    <h2>🚜 Tecnologia no Agronegócio</h2>
 
-            <ul>
-                <li>💧 Reutilização da água da chuva</li>
-                <li>🌿 Rotação de culturas</li>
-                <li>🚜 Agricultura de precisão</li>
-                <li>♻️ Compostagem orgânica</li>
-            </ul>
-        </section>
-    </main>
+    <div class="card">
+        <h3>Drones</h3>
+        <p>
+            Utilizados para monitorar plantações e identificar problemas rapidamente.
+        </p>
+    </div>
 
-    <script src="script.js"></script>
+    <div class="card">
+        <h3>Sensores Inteligentes</h3>
+        <p>
+            Medem a umidade do solo e ajudam a economizar água.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>GPS Agrícola</h3>
+        <p>
+            Auxilia máquinas agrícolas a trabalharem com maior precisão.
+        </p>
+    </div>
+</section>
+
+<section id="curiosidades">
+    <h2>💡 Curiosidades</h2>
+
+    <button onclick="mostrarCuriosidade()">
+        Mostrar Curiosidade
+    </button>
+
+    <p id="curiosidade"></p>
+</section>
+
+<footer>
+    <p>Projeto Agrinho 2026 - Agro Forte, Futuro Sustentável</p>
+</footer>
+
+<script src="script.js"></script>
 
 </body>
 </html>

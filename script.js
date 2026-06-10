@@ -1,9 +1,17 @@
-function calcular() {
+const curiosidades = [
+    "O Brasil está entre os maiores produtores de alimentos do mundo.",
+    "O plantio direto ajuda a conservar o solo e reduzir a erosão.",
+    "Drones podem monitorar grandes áreas agrícolas em poucos minutos.",
+    "A agricultura de precisão reduz desperdícios de água e fertilizantes.",
+    "A preservação das matas ciliares protege rios e nascentes."
+];
 
-    let litros = Number(document.getElementById("agua").value);
+function mostrarCuriosidade(){
 
-    let economia = litros * 0.3;
+    const numero = Math.floor(
+        Math.random() * curiosidades.length
+    );
 
-    document.getElementById("resultado").innerHTML =
-        `Você pode economizar aproximadamente ${economia.toFixed(1)} litros de água por dia utilizando técnicas sustentáveis.`;
+    document.getElementById("curiosidade").innerHTML =
+        curiosidades[numero];
 }
